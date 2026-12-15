@@ -37,7 +37,9 @@ const registerUser = async (data) => {
 
 const loginUser = async(data) => {
     const {email, password} = data;
-    const user = await prisma.user.findUnique({where: {email}},);
+    const user = await prisma.user.findUnique({where: {email}, omit: {
+        password: false
+    }},);
     if(!user || !(await bcrypt.compare(password, user.password))) throw new AppError("Invalid email or password", 401);
 
     const token = generateToken(user.id);
