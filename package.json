@@ -9,8 +9,7 @@
     "prisma:generate": "prisma generate",
     "prisma:migrate": "prisma migrate dev",
     "prisma:studio": "prisma studio",
-    "prisma:seed": "node prisma/seed.js",
-    "postinstall": "prisma skills sync || exit 0"
+    "prisma:seed": "node prisma/seed.js"
   },
   "keywords": [],
   "type": "module",
