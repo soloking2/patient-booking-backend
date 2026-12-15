@@ -10,7 +10,7 @@ const options = {
         },
         servers: [
             {
-                url: `${process.env.NODE_ENV === 'production' ? "https://patient-booking-backend-5np6.onrender.com/" : "http://localhost/"} api/`
+                url: `${process.env.NODE_ENV === 'production' ? "https://patient-booking-backend-5np6.onrender.com/" : "http://localhost/"}api/`
             }
         ],
         components: {
